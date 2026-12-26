@@ -1,7 +1,7 @@
 import os
 import shutil
 import hashlib
-folder = r"C:\Users\hp\hy"
+folder = input("Enter folder path: ")
 def func(b,i):
     path = os.path.join(folder,b)
     os.makedirs(path,exist_ok=True)
